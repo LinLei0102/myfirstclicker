@@ -28,3 +28,7 @@ THE NEW ERA HAS BEGUN with break_infinity.js - me at 21:53 15.11.2026.
 - 部分硬编码弹窗（预设/存档命名、格式错误提示）也已补上中文分支。
 - 术语：Prestige→转生、Reflash→重刷、supercoins→超级币、hypercoins→超限币、digital coins→数字币、Overdrive→超载、Fortune→财富、Balance→平衡、U-tils→U-工具 等。
 - 已知限制：内部代号（`*_SC_*`）、品牌戏仿名（Imtel、Epple）与代码/命令名按原文保留。
+
+### 离线分支 `offline-local`
+- 该分支把所有依赖（break_infinity.js、i18next、Popper、SortableJS）改为直接加载仓库内 `node_modules/`，不再访问任何外部 CDN，可完全离线运行。
+- 部署（GitHub Pages）已切换到此分支；本地直接打开 `game/index.html` 时浏览器可能因 CORS 拦 `fetch`，建议用本地静态服务器运行（如 `npx serve` 或 `python -m http.server`）。

@@ -1,7 +1,6 @@
 async function initLocalization() {
-    try {
-        await import('https://cdn.jsdelivr.net/npm/i18next@23/i18next.min.js');
-    } catch {
+    // i18next 已在 index.html 中通过本地脚本加载，这里直接使用全局 i18next
+    if (typeof i18next === 'undefined') {
         await import('../../node_modules/i18next/i18next.min.js');
     }
 
